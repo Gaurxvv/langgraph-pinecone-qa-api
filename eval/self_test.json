@@ -1,0 +1,72 @@
+[
+  {
+    "question": "What court heard the Arvind v Northfield matter?",
+    "expected_sources": ["01_matter_memo_arvind_v_northfield.md"],
+    "notes": "pass: correctly cited District Court, Riverside Bench"
+  },
+  {
+    "question": "When was the written contract signed in the Arvind Mehta v Northfield case?",
+    "expected_sources": ["01_matter_memo_arvind_v_northfield.md"],
+    "notes": "pass: correctly cited 12 January 2024"
+  },
+  {
+    "question": "How long is the notice period for Bluecrest Analytics employment agreements?",
+    "expected_sources": ["02_employment_agreement_excerpt.md"],
+    "notes": "pass: correctly cited 60 days written notice"
+  },
+  {
+    "question": "How long does the non-compete clause last for Bluecrest Analytics employees?",
+    "expected_sources": ["02_employment_agreement_excerpt.md"],
+    "notes": "pass: correctly cited 12 months after leaving"
+  },
+  {
+    "question": "When must parties file written arguments before a listed hearing date?",
+    "expected_sources": ["03_hearing_notice_template.md"],
+    "notes": "pass: correctly cited seven clear days before date"
+  },
+  {
+    "question": "To what date was the Lakeview Society v City Water Board case adjourned?",
+    "expected_sources": ["03_hearing_notice_template.md"],
+    "notes": "pass: correctly cited adjourned to 22 September 2025"
+  },
+  {
+    "question": "What is the mandatory mediation period under Section 14 of the Riverside Commercial Courts Act?",
+    "expected_sources": ["04_statute_style_excerpt_fictional.md"],
+    "notes": "pass: correctly cited mandatory mediation for 30 days"
+  },
+  {
+    "question": "What rate of interest is awarded on delayed payments under Section 22 of the Riverside Commercial Courts Act?",
+    "expected_sources": ["04_statute_style_excerpt_fictional.md"],
+    "notes": "pass: correctly cited simple interest at 9% per year"
+  },
+  {
+    "question": "What percentage of open invoices did Northfield offer to pay in settlement talks?",
+    "expected_sources": ["05_counsel_notes_settlement.md"],
+    "notes": "pass: correctly cited 70% of open invoices"
+  },
+  {
+    "question": "What was the client counter instruction percentage in the Northfield settlement notes?",
+    "expected_sources": ["05_counsel_notes_settlement.md"],
+    "notes": "pass: correctly cited counter at 85%"
+  },
+  {
+    "question": "What is the monthly rent for Unit 4B at Harbor View Tower?",
+    "expected_sources": ["06_property_lease_clause.md"],
+    "notes": "pass: correctly cited Monthly rent: ₹45,000"
+  },
+  {
+    "question": "Is subletting allowed under the lease for Unit 4B, Harbor View Tower?",
+    "expected_sources": ["06_property_lease_clause.md"],
+    "notes": "pass: correctly cited Subletting is not allowed without written consent"
+  },
+  {
+    "question": "Who is the current CEO of Apple Inc.?",
+    "expected_sources": [],
+    "notes": "pass: returned 'I cannot find this in the provided documents.' with no citations"
+  },
+  {
+    "question": "What are the rules for traffic parking fines in New York City?",
+    "expected_sources": [],
+    "notes": "pass: returned 'I cannot find this in the provided documents.' with no citations"
+  }
+]
