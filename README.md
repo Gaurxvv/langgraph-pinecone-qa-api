@@ -151,13 +151,3 @@ eval/self_test.json     self-test questions
 eval/run_self_test.py   runs self_test.json against a live API
 ```
 
-## Notes / what's not done
-
-- Chunking is a lightweight paragraph+sentence splitter (no extra dependency); swap in `langchain-text-splitters` if you want something more sophisticated.
-- Only `.txt`/`.md` ingestion is wired up -- add a PDF/docx extractor if the corpus needs it.
-- Single embedding/LLM provider (OpenAI) for simplicity; swap the calls in `app/pinecone_store.py` (`embed_texts`) and `app/graph.py` (`_chat_json`) for a different provider.
-- No reranker/hybrid search -- listed as an optional extra in the brief, not required.
-
-## Demo video
-
-`<link to a 5-10 min video: install -> ingest -> start API -> a few /ask calls with citations -> one out-of-corpus question -> a walkthrough of docs/langgraph.md>`
